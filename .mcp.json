@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "onshape": {
+      "type": "stdio",
+      "command": "uv",
+      "args": [
+        "run",
+        "--quiet",
+        "--no-editable",
+        "--project",
+        "/Users/kyle/Documents/Antigravity/CAD-MCP",
+        "onshape-mcp"
+      ],
+      "env": {}
+    }
+  }
+}
