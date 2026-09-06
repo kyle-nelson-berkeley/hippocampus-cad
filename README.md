@@ -10,11 +10,12 @@
 
 I am a visiting researcher at TU Hamburg, building one of these robots. I needed to change a
 3D-printed part at the back, the rear mount. Its design file is in Autodesk Inventor, which I do
-not have, so I measured the finished part and rebuilt it in Onshape, the design program I do use.
+not have, so I measured the printed part and rebuilt it in Onshape, the program I do use.
 
 - One program slices the printed shape and draws its outlines on a millimetre grid.
-- A second reads exact hole sizes and rounded-corner sizes out of the design file.
-- A third lays my rebuild over the original, so any leftover difference shows up.
+- A second reads exact hole and rounded-corner sizes out of a neutral export any program can
+  open.
+- A third lays my rebuild over the original, so any difference shows up.
 
 ## Links
 
@@ -22,5 +23,5 @@ not have, so I measured the finished part and rebuilt it in Onshape, the design 
 - [FinnBreu/hippocampus-cad](https://github.com/FinnBreu/hippocampus-cad) — the original
 - [my portfolio](https://kyle-nelson-berkeley.vercel.app/)
 
-Written in Python. One program uses nothing beyond Python itself. The other two use `numpy` and
-`matplotlib`, and the overlay one also needs `shapely`.
+Written in Python. The measuring one needs nothing beyond Python; the slicing one uses `numpy`
+and `matplotlib`; the overlay one uses `numpy` and `shapely`.
